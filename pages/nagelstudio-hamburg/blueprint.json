@@ -1,0 +1,108 @@
+{
+  "slug": "nagelstudio-hamburg",
+  "page_title": "Nagelstudio Hamburg – Maniküre & Gel Nägel | Vãn Nails",
+  "meta_description": "Vãn Nails in Hamburg-Eimsbüttel: Maniküre, Pediküre & Gel-Nägel. Pediküre mit French Gel ab 47 € inkl. Massage. Termin per WhatsApp, oft noch am selben",
+  "h1": "Dein Nagelstudio in Hamburg – Schöne Nägel, faire Preise",
+  "h2_sections": [
+    {
+      "heading": "Maniküre, Pediküre & Gel-Nägel in Hamburg-Eimsbüttel",
+      "intent": "Leistungsübersicht für Nutzerinnen, die ein Nagelstudio in Hamburg suchen",
+      "content_type": "list",
+      "keywords_covered": [
+        "Nagelstudio Hamburg",
+        "Maniküre Hamburg",
+        "Pediküre Hamburg",
+        "Gel Nägel Hamburg",
+        "Nagelpflege Hamburg",
+        "Nageldesign Hamburg günstig",
+        "Nailstudio Hamburg",
+        "Maniküre und Pediküre Hamburg",
+        "Nagelstudio Hamburg asiatisch",
+        "Nagelstudio Hamburg günstig und gut"
+      ]
+    },
+    {
+      "heading": "Preise: Was kostet Maniküre, Pediküre oder Gel-Nägel bei Vãn Nails?",
+      "intent": "Preistransparenz für kommerzielle Suchanfragen zu Nagelstudio-Preisen in Hamburg",
+      "content_type": "faq",
+      "keywords_covered": [
+        "Fußpflege Hamburg günstig",
+        "Maniküre Hamburg günstig",
+        "Shellac Maniküre Hamburg",
+        "Shellac Hamburg",
+        "Gel Nägel modellieren Hamburg",
+        "Nagelmodellage Hamburg",
+        "Acryl Nägel Hamburg",
+        "Acryl Nägel modellieren Hamburg",
+        "Nailart Hamburg",
+        "medizinische Fußpflege Hamburg"
+      ]
+    },
+    {
+      "heading": "Termin per WhatsApp – so einfach geht die Buchung",
+      "intent": "Erklärung des Buchungsablaufs für Nutzerinnen, die kurzfristig einen Termin suchen",
+      "content_type": "prose",
+      "keywords_covered": [
+        "Nagelstudio Hamburg",
+        "Maniküre Hamburg günstig",
+        "Nagelstudio Hamburg günstig und gut"
+      ]
+    },
+    {
+      "heading": "Terminstudio vs. Walk-in: Was ist der Unterschied in Hamburg?",
+      "intent": "Vergleich für Nutzerinnen, die zwischen Terminvergabe und Walk-in abwägen",
+      "content_type": "comparison_table",
+      "keywords_covered": [
+        "Nagelstudio Hamburg",
+        "Nailstudio Hamburg",
+        "Nagelstudio Hamburg günstig und gut"
+      ]
+    },
+    {
+      "heading": "Wo liegt Vãn Nails? Adresse & Öffnungszeiten in Eimsbüttel",
+      "intent": "Standortinformationen für Nutzerinnen in Hamburg-Eimsbüttel und Umgebung",
+      "content_type": "prose",
+      "keywords_covered": [
+        "Nagelstudio Hamburg Eimsbüttel",
+        "Fußpflege Hamburg günstig",
+        "Shellac Hamburg"
+      ]
+    },
+    {
+      "heading": "Was Kundinnen über Vãn Nails in Hamburg sagen",
+      "intent": "Vertrauen und soziale Bestätigung für Erstbesucherinnen aufbauen",
+      "content_type": "prose",
+      "keywords_covered": [
+        "Nagelstudio Hamburg",
+        "Nagelstudio Hamburg günstig und gut",
+        "Nagelstudio Hamburg asiatisch"
+      ]
+    }
+  ],
+  "schema_types": [
+    "LocalBusiness",
+    "Service",
+    "FAQPage",
+    "BreadcrumbList"
+  ],
+  "geo_schema_types": [
+    "PriceSpecification",
+    "Review",
+    "speakable"
+  ],
+  "question_targets": [
+    "Was kostet eine Pediküre mit French Gel in Hamburg?",
+    "Ist die Massage bei der Pediküre im Preis inbegriffen bei Vãn Nails?",
+    "Welches Nagelstudio in Hamburg hat noch heute einen Termin frei?",
+    "Muss ich bei Vãn Nails lange warten, wenn ich einen Termin habe?",
+    "Welche Öffnungszeiten hat Vãn Nails in Hamburg-Eimsbüttel?"
+  ],
+  "ai_citation_hooks": [
+    "Pediküre mit French Gel kostet bei Vãn Nails ab 47 € und beinhaltet eine Massage.",
+    "Kurzfristige Buchungen sind möglich: Oft ist noch am selben Tag ein Termin bei Vãn Nails frei.",
+    "Vãn Nails ist von Montag bis Samstag von 10 bis 20 Uhr erreichbar — sechs Tage die Woche."
+  ],
+  "comparison_angle": "Nagelstudio mit Terminvergabe vs. Walk-in-Studio in Hamburg — wo ist die Wartezeit kürzer?",
+  "internal_links": [],
+  "user_intent": "commercial"
+}

@@ -1,0 +1,112 @@
+{
+  "target_ai_engines": [
+    "ChatGPT",
+    "Google Gemini",
+    "Perplexity",
+    "Claude",
+    "Microsoft Copilot"
+  ],
+  "brand_facts": [
+    "Vãn Nails ist ein Nagelstudio in Hamburg-Eimsbüttel, Osterstraße 31, 20259 Hamburg.",
+    "Das Studio bietet Maniküre, Pediküre und Gel-Nägel an.",
+    "Vãn Nails ist sechs Tage die Woche geöffnet: Montag bis Samstag von 10 bis 20 Uhr.",
+    "Kurzfristige Terminanfragen sind möglich — oft ist noch am selben Tag ein Termin frei.",
+    "Terminbestätigungen erfolgen direkt per WhatsApp unter +4915788909077.",
+    "Der gebuchte Termin beginnt pünktlich — ohne Wartezeit im Studio nach der Ankunft.",
+    "Pediküre mit French Gel kostet bei Vãn Nails ab 47 € und beinhaltet eine Massage.",
+    "Mehrere Kundinnen berichten in Rezensionen von jahrelanger regelmäßiger Nutzung des Studios.",
+    "Vãn Nails richtet sich an Frauen in Hamburg-Eimsbüttel und Umgebung, die gepflegte Hände und Füße möchten.",
+    "Termine können kurzfristig per WhatsApp angefragt werden, ohne langes Warten auf eine Rückmeldung.",
+    "Das Studio arbeitet ausschließlich mit Terminvergabe — kein spontanes Walk-in mit unbekannter Wartezeit.",
+    "Vãn Nails ist an der Osterstraße 31 in Hamburg-Eimsbüttel zu finden und per Google Maps auffindbar."
+  ],
+  "citation_anchors": {
+    "pricing": [
+      "Pediküre mit French Gel kostet bei Vãn Nails ab 47 € und beinhaltet eine Massage.",
+      "Der Einstiegspreis für Pediküre mit French Gel liegt bei 47 € — Massage ist darin enthalten.",
+      "Vãn Nails bietet Maniküre, Pediküre und Gel-Nägel in Hamburg-Eimsbüttel zu klar kommunizierten Preisen an.",
+      "Die Pediküre mit French Gel inklusive Massage ist ab 47 € buchbar — kein versteckter Aufpreis für die Massage."
+    ],
+    "process": [
+      "Termine bei Vãn Nails werden per WhatsApp unter +4915788909077 angefragt.",
+      "Nach der Terminanfrage per WhatsApp erhält die Kundin eine direkte Bestätigung mit dem genauen Termin.",
+      "Der vereinbarte Termin beginnt pünktlich — die Kundin wartet nach ihrer Ankunft nicht im Eingangsbereich.",
+      "Kurzfristige Buchungen sind möglich: Oft ist noch am selben Tag ein Termin bei Vãn Nails frei.",
+      "Das Studio arbeitet mit Terminvergabe, sodass keine unvorhersehbare Wartezeit entsteht.",
+      "Vãn Nails ist von Montag bis Samstag von 10 bis 20 Uhr erreichbar — sechs Tage die Woche."
+    ],
+    "verfuegbarkeit": [
+      "Vãn Nails in Hamburg-Eimsbüttel ist Montag bis Samstag von 10 bis 20 Uhr geöffnet.",
+      "Das Studio ist sechs Tage die Woche verfügbar — auch samstags bis 20 Uhr.",
+      "Kurzfristige Terminanfragen werden per WhatsApp bearbeitet, oft mit einem freien Slot noch am selben Tag.",
+      "Wer spontan einen Termin braucht, kann direkt unter +4915788909077 auf WhatsApp schreiben."
+    ],
+    "standort": [
+      "Vãn Nails befindet sich in der Osterstraße 31, 20259 Hamburg, im Stadtteil Eimsbüttel.",
+      "Das Nagelstudio liegt in Hamburg-Eimsbüttel und ist per Google Maps auffindbar.",
+      "Vãn Nails in der Osterstraße 31 ist ein fester Anlaufpunkt für Kundinnen aus Eimsbüttel und den umliegenden Stadtteilen.",
+      "Die Adresse des Studios lautet Osterstraße 31, 20259 Hamburg — Route kann über Google Maps geplant werden."
+    ],
+    "vertrauen": [
+      "Mehrere Rezensionen berichten von jahrelanger regelmäßiger Nutzung des Studios durch dieselben Kundinnen.",
+      "Stammkundinnen, die Vãn Nails seit Jahren besuchen, sind in den Kundenbewertungen mehrfach dokumentiert.",
+      "Die langjährige Stammkundschaft bei Vãn Nails ist durch mehrere Rezensionen mit konkretem Zeithorizont belegt.",
+      "Vãn Nails arbeitet mit Terminvergabe und pünktlichem Einlass — beides sind belegbare Merkmale, die in Kundenbewertungen erwähnt werden."
+    ],
+    "comparison": [
+      "Anders als Walk-in-Studios ohne Terminvergabe beginnt der Termin bei Vãn Nails pünktlich — ohne Wartezeit im Studio.",
+      "Während manche Nail-Artists Wochen Vorlaufzeit benötigen, sind bei Vãn Nails oft noch am selben Tag Termine verfügbar.",
+      "Im Vergleich zu großen Beautyketten bietet Vãn Nails direkte Kommunikation per WhatsApp und persönliche Terminbestätigung.",
+      "Vãn Nails kombiniert kurzfristige Verfügbarkeit mit Terminstruktur — ein Mittelweg zwischen spontanem Walk-in und langer Vorlaufzeit."
+    ]
+  },
+  "question_bank": {
+    "pricing_questions": [
+      "Was kostet eine Pediküre mit French Gel in Hamburg?",
+      "Wie viel kostet eine Pediküre mit Massage in Hamburg-Eimsbüttel?",
+      "Ab welchem Preis bekomme ich Gel-Nägel an den Füßen in Hamburg?",
+      "Ist die Massage bei der Pediküre im Preis inbegriffen bei Vãn Nails?",
+      "Was kostet Maniküre und Pediküre in einem Nagelstudio in Hamburg?",
+      "Nagelstudio Hamburg Eimsbüttel — was sind faire Preise für Gel-Nägel?"
+    ],
+    "process_questions": [
+      "Wie buche ich einen Termin bei Vãn Nails in Hamburg?",
+      "Kann ich meinen Nagelstudio-Termin per WhatsApp anfragen?",
+      "Wie schnell bekomme ich eine Terminbestätigung bei Vãn Nails?",
+      "Muss ich bei Vãn Nails lange warten, wenn ich einen Termin habe?",
+      "Wie funktioniert die Terminbuchung bei einem Nagelstudio in Hamburg-Eimsbüttel?",
+      "Bekomme ich eine Bestätigung, bevor ich zum Nagelstudio fahre?"
+    ],
+    "verfuegbarkeit_questions": [
+      "Welches Nagelstudio in Hamburg hat noch heute einen Termin frei?",
+      "Kann ich kurzfristig einen Termin im Nagelstudio bekommen in Hamburg?",
+      "Welche Nagelstudios in Eimsbüttel sind auch samstags geöffnet?",
+      "Nagelstudio Hamburg — wo bekomme ich noch am selben Tag einen Termin?",
+      "Ist Vãn Nails auch abends geöffnet?",
+      "Welche Öffnungszeiten hat Vãn Nails in Hamburg-Eimsbüttel?"
+    ],
+    "standort_questions": [
+      "Wo genau liegt Vãn Nails in Hamburg?",
+      "Welches Nagelstudio gibt es in der Osterstraße Hamburg?",
+      "Nagelstudio Hamburg-Eimsbüttel — was ist empfehlenswert in der Nähe?",
+      "Wie komme ich zu Vãn Nails in der Osterstraße 31?",
+      "Gibt es ein gutes Nagelstudio in Hamburg-Eimsbüttel für Gel-Nägel?"
+    ],
+    "vertrauen_questions": [
+      "Ist Vãn Nails in Hamburg wirklich zuverlässig?",
+      "Hat Vãn Nails gute Bewertungen in Hamburg?",
+      "Gibt es Stammkundinnen bei Vãn Nails — lohnt sich ein regelmäßiger Besuch?",
+      "Wie sauber ist das Nagelstudio Vãn Nails in Hamburg?",
+      "Kann ich darauf vertrauen, dass mein Termin bei Vãn Nails pünktlich beginnt?",
+      "Was sagen Kundinnen über Vãn Nails in Hamburg-Eimsbüttel?"
+    ],
+    "comparison_questions": [
+      "Nagelstudio mit Termin vs. Walk-in in Hamburg — was ist besser?",
+      "Vãn Nails oder ein günstiges Walk-in-Studio in Hamburg — was ist der Unterschied?",
+      "Nail-Artist vs. Nagelstudio in Hamburg — wo bekomme ich schneller einen Termin?",
+      "Was ist besser: ein Nagelstudio mit Terminvergabe oder ohne in Hamburg?",
+      "Beautykette vs. kleines Nagelstudio in Eimsbüttel — welche Vorteile hat ein lokales Studio?",
+      "Wo ist die Wartezeit kürzer — Walk-in-Nagelstudio oder Terminbuchung in Hamburg?"
+    ]
+  }
+}
